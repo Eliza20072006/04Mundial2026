@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mundial 2026: Pasión Global</title>
+  <link rel="icon" href="images/Logo de la mundial.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#equipos">Equipos</a></li>
+      <li><a href="#calendario">Calendario</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECCIÓN INICIO -->
+  <section id="inicio" class="inicio">
+    <h1>Mundial 2026: Pasión Global</h1>
+    <h2>Un evento que une al mundo</h2>
+    <h3>Estados Unidos, México y Canadá</h3>
+
+    <div class="contenedor">
+      <img src="images/Logo de la mundial.png" alt="Logo Mundial 2026" class="logo">
+      <div class="banderas">
+        <img src="images/Bandera de Estados Unidos.png" alt="Bandera Estados Unidos">
+        <img src="images/Bandera de México.png" alt="Bandera México">
+        <img src="images/Bandera de Canadá.png" alt="Bandera Canadá">
+      </div>
+      <p>El Mundial 2026 será el primero con 48 equipos, celebrado en tres países anfitriones.</p>
+      <p>¡Una verdadera unión del fútbol!</p>
+      <button onclick="mostrarDetalles()">Ver más detalles</button>
+    </div>
+
+    <div id="detalles" class="oculto detalles">
+      <h2>Detalles del Mundial 2026</h2>
+      <p>
+        El Mundial 2026 marcará un antes y un después en la historia del fútbol.  
+        Será el primer torneo con 48 equipos y se jugará en tres países: Estados Unidos, México y Canadá.  
+        Este evento busca unir culturas, celebrar la pasión por el deporte y promover la diversidad global.
+      </p>
+      <p>
+        Las sedes estarán distribuidas en ciudades emblemáticas como Los Ángeles, Ciudad de México y Toronto,  
+        ofreciendo una experiencia única para jugadores y aficionados.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECCIÓN EQUIPOS -->
+  <section id="equipos" class="equipos">
+    <h1>Equipos Clasificados al Mundial 2026</h1>
+    <h2>Una nueva era del fútbol</h2>
+
+      <p style="font-size: 20px;">El Mundial 2026 contará con 48 selecciones nacionales, ampliando la emoción y la diversidad del torneo.</p>
+
+      <div class="mapa mental -equipos">
+        <ul> 
+          <li>Brasil</li>
+          <li>Argentina</li>
+          <li>Francia</li>
+          <li>Alemania</li>
+          <li>España</li>
+          <li>México</li>
+          <li>Estados Unidos</li>
+          <li>Canadá</li>
+        </ul> 
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CALENDARIO -->
+  <section id="calendario" class="calendario">
+    <h1>Calendario del Mundial 2026</h1>
+    <h2>Fechas y sedes principales</h2>
+
+    <div class="contenedor">
+      <img src="images/Logo de la mundial.png" alt="Logo Mundial 2026" class="logo">
+      <div class="banderas">
+        <img src="images/Bandera de Estados Unidos.png" alt="Bandera Estados Unidos">
+        <img src="images/Bandera de México.png" alt="Bandera México">
+        <img src="images/Bandera de Canadá.png" alt="Bandera Canadá">
+      </div>
+
+      <p style="font-size: 20px;">El torneo se celebrará del <strong>11 de junio al 19 de julio de 2026</strong> en tres países anfitriones:</p>
+
+      <div class="calendario-cuadros">
+        <div class="cuadro">
+          <h3>Estados Unidos:12 junio 2026 - 19 julio 2026</h3>
+          <p>Ciudades: Los Ángeles, Nueva York, Miami</p>
+        </div>
+        <div class="cuadro">
+          <h3>México: 11 junio 2026 - 5 julio 2026</h3>
+          <p>Ciudades: Guadalajara, Monterrey, Ciudad de México</p>
+        </div>
+        <div class="cuadro">
+          <h3>Canadá: 12 junio 2026 - 3 julio 2026</h3>
+          <p>Ciudades: Toronto, Vancouver</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+	
+  <script>
+    function mostrarDetalles() {
+      document.getElementById("detalles").classList.toggle("oculto");
+    }
+  </script>
+</body>
+</html>

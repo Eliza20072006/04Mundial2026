@@ -1,0 +1,245 @@
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* NAV */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  background-color: #003366;
+  padding: 10px;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00cc66;
+}
+
+/* SECCIÓN INICIO */
+.inicio {
+  background-color: #ffffff;
+  padding: 30px;
+  transition: background-color 0.5s ease;
+}
+
+.inicio:hover {
+  background-color: #e8ffe8;
+}
+
+h1 {
+  color: #006400;
+  margin-top: 20px;
+}
+
+h2 {
+  color: #004d00;
+}
+
+h3 {
+  color: #333;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+
+.logo {
+  width: 180px;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+.banderas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.banderas img {
+  width: 120px;
+  border: 2px solid #333;
+  transition: transform 0.3s;
+}
+
+.banderas img:hover {
+  transform: scale(1.1);
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #006400;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #00cc66;
+}
+
+.detalles {
+  background-color: #e6ffe6;
+  border: 2px solid #006400;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  animation: fadeIn 0.8s ease;
+}
+
+.oculto {
+  display: none;
+}
+
+/* SECCIÓN EQUIPOS */
+.equipos {
+  background-color: #e6f0ff;
+  padding: 30px;
+  transition: background-color 0.5s ease;
+}
+
+.equipos:hover {
+  background-color: #d0e0ff;
+}
+
+.cuadro-equipos ul {
+  list-style: none;
+  padding: 0;
+  font-size: 20px;
+  background-color: #ffffff;
+  border: 2px solid #333;
+  width: 300px
+h1 {
+  color: #006400;
+  margin-top: 20px;
+}
+
+h2 {
+  color: #004d00;
+}
+
+h3 {
+  color: #333;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+
+.logo {
+  width: 180px;
+  margin-bottom: 10px;
+}
+
+.banderas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.banderas img {
+  width: 120px;
+  border: 2px solid #333;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #006400;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.detalles {
+  background-color: #e6ffe6;
+  border: 2px solid #006400;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.oculto {
+  display: none;
+}
+
+/* SECCIÓN EQUIPOS */
+.equipos {
+  background-color: #e6f0ff;
+  padding: 30px;
+}
+
+.cuadro-equipos ul {
+  list-style: none;
+  padding: 0;
+  font-size: 20px;
+  background-color: #ffffff;
+  border: 2px solid #333;
+  width: 300px;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.cuadro-equipos li {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+/* SECCIÓN CALENDARIO */
+.calendario {
+  background-color: #fff0e6;
+  padding: 30px;
+}
+
+.calendario-cuadros {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px;
+}
+
+.cuadro {
+  background-color: #ffffff;
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+}
+
+.cuadro h3 {
+  color: #006400;
+  margin-bottom: 10px
